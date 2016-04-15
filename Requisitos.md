@@ -1,5 +1,0 @@
--Inserir ate no maximo 20 numeros
--Contar quantos pares
--Contar quantos impares
--Contar Quantos sao primos
--Dar resultado da soma de todos eles
